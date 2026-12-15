@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casmi26"
+version = "1.0.0"
+description = "Leak-free MS/MS evaluation, bridge-tree cleavage Peak-IDF scoring, C2 consensus gating, KEEP_TOP5 fusion, and 74-submission shake-up forensics for Enveda CASMI 2026."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Aman Khanna" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+chem = ["rdkit>=2024.3"]
+charts = ["matplotlib>=3.8"]
+ml = ["torch>=2.2", "polars>=1.0"]
+dev = ["pytest>=8.0", "ruff>=0.6", "mypy>=1.11", "pandas-stubs", "types-setuptools"]
+
+[project.scripts]
+casmi26 = "casmi26.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "I", "UP"]
+ignore = ["E741"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["casmi26"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

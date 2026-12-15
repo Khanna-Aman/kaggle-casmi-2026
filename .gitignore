@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Competition data, checkpoints, and outputs (never commit)
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+*.sqlite
+*.db
+submission.csv
+submission_*.csv
+!data/submissions_ledger.csv
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+*.log
+.env
+.env.*
