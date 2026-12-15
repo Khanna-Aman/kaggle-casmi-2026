@@ -1,0 +1,128 @@
+{
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "competition_name": "Enveda CASMI 2026: Molecule Identification from Mass Spectra",
+  "closed_utc": "2026-12-14T23:59:00Z",
+  "metric": "MRR@25 (InChIKey-14 connectivity match after stereochemistry removal and tautomer canonicalization)",
+  "n_teams_private": 7424,
+  "n_teams_public": 7425,
+  "public_split_fraction": 0.31,
+  "private_split_fraction": 0.69,
+  "estimated_test_molecules_total": 400,
+  "estimated_public_molecules": 124,
+  "estimated_private_molecules": 276,
+  "private_cutoffs": {
+    "rank_1": {
+      "rank": 1,
+      "score": 0.509,
+      "public_rank_1_reference": 0.595
+    },
+    "rank_2": {
+      "rank": 2,
+      "score": 0.486
+    },
+    "rank_3": {
+      "rank": 3,
+      "score": 0.473
+    },
+    "rank_5": {
+      "rank": 5,
+      "score": 0.463
+    },
+    "rank_10": {
+      "rank": 10,
+      "score": 0.449
+    },
+    "gold": {
+      "rank": 24,
+      "score": 0.433,
+      "public_cutoff_reference": 0.556
+    },
+    "silver": {
+      "rank": 371,
+      "score": 0.382,
+      "public_cutoff_reference": 0.535
+    },
+    "bronze": {
+      "rank": 742,
+      "score": 0.374,
+      "public_cutoff_reference": 0.532
+    }
+  },
+  "official_result": {
+    "selected_submission_ids": [59836127, 59836118],
+    "public_score": 0.532,
+    "public_rank": 1852,
+    "private_score": 0.370,
+    "private_rank": 1899,
+    "private_percentile": 25.58,
+    "tie_block_0370_ranks": [1166, 2036],
+    "tie_block_0370_count": 871
+  },
+  "best_unselected": {
+    "submission_id": 59625536,
+    "label": "thu-s2 (8P + MIST-NP + C2 k=0.72)",
+    "public_score": 0.528,
+    "private_score": 0.376,
+    "hypothetical_private_rank_range": [582, 623],
+    "hypothetical_percentile": 7.84,
+    "medal_zone": "bronze"
+  },
+  "private_score_rank_bands": [
+    {"score": 0.376, "rank_min": 582, "rank_max": 623, "medal": "bronze"},
+    {"score": 0.375, "rank_min": 624, "rank_max": 724, "medal": "bronze"},
+    {"score": 0.374, "rank_min": 725, "rank_max": 790, "medal": "bronze_line"},
+    {"score": 0.373, "rank_min": 791, "rank_max": 874, "medal": "none"},
+    {"score": 0.372, "rank_min": 875, "rank_max": 1028, "medal": "none"},
+    {"score": 0.370, "rank_min": 1166, "rank_max": 2036, "medal": "none"}
+  ],
+  "cv_vindication_ladder": [
+    {
+      "arm": "Unanimous C2 (k=1.00, thu-s1)",
+      "offline_regime": "unanimous_m0.10",
+      "submission_id": 59625582,
+      "c2_k_frac": 1.0,
+      "cv3_mrr25": 0.25893,
+      "np139_mrr25": 0.4330,
+      "npex121_mrr25": 0.3596,
+      "public_mrr25": 0.529,
+      "private_mrr25": 0.368,
+      "note": "Baseline strict unanimous C2 (fires only 24/1,496 on CV3; 1/139 on NP139)"
+    },
+    {
+      "arm": "Consensus C2 (k=0.72, thu-s2)",
+      "offline_regime": "k0.70_m0.05 / k0.75_m0.10",
+      "submission_id": 59625536,
+      "c2_k_frac": 0.72,
+      "cv3_mrr25": 0.27614,
+      "np139_mrr25": 0.4462,
+      "npex121_mrr25": 0.39959,
+      "public_mrr25": 0.528,
+      "private_mrr25": 0.376,
+      "note": "Best Private (#582/7,424, Bronze, +0.012 over 0.531 fork 0.364)"
+    },
+    {
+      "arm": "Consensus C2 (k=0.62, thu-s3)",
+      "offline_regime": "k0.60_m0.05",
+      "submission_id": 59625556,
+      "c2_k_frac": 0.62,
+      "cv3_mrr25": 0.29659,
+      "np139_mrr25": 0.46539,
+      "npex121_mrr25": 0.43678,
+      "public_mrr25": 0.523,
+      "private_mrr25": 0.375,
+      "note": "Tied #2 Private (#624/7,424, Bronze; NPex Hit@1 14.1% -> 28.9%)"
+    },
+    {
+      "arm": "Guarded Free R1 (thu-s4)",
+      "offline_regime": "free (lib < 0.825)",
+      "submission_id": 59625566,
+      "c2_k_frac": 0.72,
+      "cv3_mrr25": null,
+      "np139_mrr25": 0.4546,
+      "npex121_mrr25": 0.40785,
+      "public_mrr25": 0.515,
+      "private_mrr25": 0.373,
+      "note": "Peaks lower than k=0.62/0.72 on both NP139/NPex121 and Private, still +0.003 over 0.532 twins"
+    }
+  ]
+}
