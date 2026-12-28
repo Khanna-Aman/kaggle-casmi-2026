@@ -1,6 +1,6 @@
 # Molecule Identification from Mass Spectra: Enveda CASMI 2026
 
-**Official finish: #1,899 of 7,424 teams (25.6%, Private MRR@25 0.370) after auto-selecting twin 0.532 public-plateau runs — while four unselected clean-CV consensus runs cleared the Bronze medal line (0.374), peaking at 0.376 (#582, top 7.8%).**
+**Official finish: #1,847 of 7,275 teams (top 25.4%, Private MRR@25 0.370) after auto-selecting twin 0.532 public-plateau runs, while four unselected clean-CV consensus runs cleared the Bronze medal line (0.374), peaking at 0.376 (#582 at the close, top 7.8%).**
 
 [![CI](https://github.com/Khanna-Aman/kaggle-casmi-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanna-Aman/kaggle-casmi-2026/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
@@ -16,7 +16,7 @@
 ## In short
 
 - **Task:** identify ~400 unknown natural-product molecules from tandem mass spectra (MS/MS, timsTOF) by outputting up to 25 ranked SMILES candidates per molecule, scored by **MRR@25** on stereochemistry-stripped, tautomer-canonicalized `InChIKey[:14]` connectivity.
-- **Official result:** Public `0.532` (`#1,852 / 7,425`) → Final Private **`0.370`** (`#1,899 / 7,424`, top `25.6%`, no medal). Kaggle auto-selected two nearly identical `0.532` public-plateau submissions (`59836127` and `59836118`), placing them inside an `871`-team public-copy tie block (`#1,166..#2,036`). Final cutoffs: `#1 = 0.509`, Gold `#24 = 0.433`, Silver `#371 = 0.382`, Bronze `#742 = 0.374`.
+- **Official result:** Public `0.532` (`#1,852 / 7,425`) → Final Private **`0.370`** (`#1,847 / 7,275`, top `25.4%`, no medal). That is the standing on 28 December 2026; at the close it was `#1,899 / 7,424`, before 149 teams left the board. All other ranks and cutoffs on this page are from the close. Kaggle auto-selected two nearly identical `0.532` public-plateau submissions (`59836127` and `59836118`), placing them inside an `871`-team public-copy tie block (`#1,166..#2,036`). Final cutoffs: `#1 = 0.509`, Gold `#24 = 0.433`, Silver `#371 = 0.382`, Bronze `#742 = 0.374`.
 - **What the Private LB revealed:** across all `74` scored submissions (`77` total, `0` errors), Public-vs-Private rank correlation among competitive runs (`pub ≥ 0.500`, `n = 66`) was only **`Spearman ρ = +0.3355` (`p = 0.0059`)**. Four **unselected** NP-clean consensus submissions (`MIST-NP` + `DreaMS-NP` + `C2 k-of-n` Rank-1 gate) cleared the `0.374` Bronze cutoff:
   - `59625536` (`thu-s2`, `C2 k = 0.72`): `0.528` Public → **`0.376` Private** (**`#582–#623 / 7,424`, top `7.8%`, Bronze**, `+0.012` over the `0.531` public-fork PB `0.364`).
   - `59625556` (`thu-s3`, `C2 k = 0.62`) and `59676268` (`fri-s1`, `+DreaMS-NP`): `0.523` Public → **`0.375` Private** (**`#624–#724`, Bronze**).
